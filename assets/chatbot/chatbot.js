@@ -111,7 +111,7 @@
         prod_drainage: {
             text: '<strong>Drainage Systems – Hepworth</strong> 🇶🇦<br><br>' +
                 'Premium thermoplastic drainage piping solutions:<br><br>' +
-                '• uPVC Drainage Pipes & Fittings (BS EN 1401)<br>• uPVC Soil & Waste Pipes<br>• HDPE Pipes (Wavin)<br>• uPVC Duct & Pressure Pipes<br><br>' +
+                '• uPVC Drainage Pipes & Fittings (BS EN 1401)<br>• uPVC Soil & Waste Pipes<br>• HDPE PE80/PE100 pipes, 20–800 mm (ISO 4427) for sewers and pumping mains<br>• Wavin HDPE soil & waste<br>• uPVC Duct & Pressure Pipes<br><br>' +
                 'Ideal for building, civil engineering, and industrial drainage.',
             buttons: [
                 { label: '🔗 View Drainage', type: 'link', url: 'products-drainage-system.html' },
@@ -124,7 +124,7 @@
         prod_plumbing: {
             text: '<strong>Plumbing Systems – Polymelt</strong> 🇩🇪<br><br>' +
                 'German-engineered PP-R & PP-RCT piping with 60+ years of excellence:<br><br>' +
-                '• ECOSAN PP-R/PP-RCT Pipes<br>• POLYMUTAN PP-R Pipes<br>• UV Resistant PP-R Pipes<br>• Mechanical PP-RCT Pipes<br><br>' +
+                '• ECOSAN PP-R/PP-RCT Pipes<br>• POLYMUTAN PP-R Pipes<br>• UV Resistant PP-R Pipes<br>• Hepworth HDPE PE80/PE100 pressure pipes for buried potable water, chilled water and industrial mains<br><br>' +
                 '50+ year service life, 100% recyclable, certified by SKZ, DVGW, WRAS.',
             buttons: [
                 { label: '🔗 View Plumbing', type: 'link', url: 'products-plumbing-system.html' },
@@ -386,7 +386,7 @@
             text: '<strong>Product Brochures</strong> 📦<br><br>' +
                 'Download technical brochures:<br><br>' +
                 '<strong>Polymelt:</strong> POLYMUTAN PP-R, ECOSAN PP-R/PP-RCT, Mechanical PP-RCT, UV PP-R<br>' +
-                '<strong>Hepworth:</strong> uPVC Drainage, Pressure Pipes, Soil & Waste, Duct Pipes, Wavin HDPE<br><br>' +
+                '<strong>Hepworth:</strong> uPVC Drainage, Pressure Pipes, Soil & Waste, Duct Pipes, Wavin HDPE, and the HDPE Pipes & Fittings manual (PE80/PE100, water, gas and industrial)<br><br>' +
                 'Visit our products page or email us to receive them.',
             buttons: [
                 { label: '📋 Products & Brochures', type: 'link', url: 'products.html' },

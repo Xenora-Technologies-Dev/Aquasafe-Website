@@ -1,6 +1,6 @@
 # Aquasafe Trading
 
-> Aquasafe Trading is a leading MEP materials supplier based in Al Ain, Abu Dhabi, UAE. We supply PPR pipes and fittings, Grundfos water pumps, Hepworth uPVC drainage systems, Rheem water heaters, and Vybik brass ball valves to residential, commercial, and infrastructure projects across the UAE.
+> Aquasafe Trading is an MEP materials supplier based in Al Ain, Abu Dhabi, UAE. We supply Polymelt PPR pipes and fittings, Hepworth PE80 and PE100 HDPE pipes (ISO 4427) for water mains and drainage, Hepworth uPVC drainage, Grundfos water pumps, Rheem water heaters, and Vybik brass ball valves to residential, commercial, and infrastructure projects across the UAE.
 
 - **Location**: Al Ain, Abu Dhabi, UAE
 - **Phone**: +971-37349475
@@ -13,16 +13,16 @@
 - [Home](https://www.aquasafeuae.com/index.html): Company overview, featured products, key brands, and why choose Aquasafe Trading.
 - [About Us](https://www.aquasafeuae.com/about.html): Company background, mission, values and team.
 - [Services](https://www.aquasafeuae.com/services.html): MEP material supply & distribution, delivery, piping consultation, custom sourcing, and technical support.
-- [Products](https://www.aquasafeuae.com/products.html): Full product range overview — PPR pipes, water pumps, drainage, water heaters and valves.
+- [Products](https://www.aquasafeuae.com/products.html): Full product range overview — PPR pipes, HDPE pipes, water pumps, drainage, water heaters and valves. Brochures, including the Hepworth HDPE pipes and fittings manual, open from this page.
 - [Projects](https://www.aquasafeuae.com/projects.html): Completed MEP material supply projects across UAE.
-- [Blog](https://www.aquasafeuae.com/blog.html): Technical guides on PPR pipe classes, pressure loss and pipe selection.
+- [Blog](https://www.aquasafeuae.com/blog.html): Technical guides on HDPE (PE80 vs PE100 and SDR), PPR pipe classes, pressure loss and pipe selection.
 - [Contact](https://www.aquasafeuae.com/contact.html): Office address, phone, WhatsApp, email and Google Maps location.
 
 ## Product Pages
 
-- [PPR Plumbing System – Polymelt](https://www.aquasafeuae.com/products-plumbing-system.html): PN10/PN16/PN20 PPR and PP-RCT pipes and fittings conforming to DIN 8077/8078. Suitable for hot and cold water, HVAC and industrial applications.
+- [PPR and HDPE Plumbing System](https://www.aquasafeuae.com/products-plumbing-system.html): Polymelt PN10/PN16/PN20 PP-R and PP-RCT pipes for hot and cold water, plus Hepworth PE80 and PE100 HDPE pressure pipes (ISO 4427, 20–800 mm) for buried potable water, chilled water and industrial mains. HDPE section: https://www.aquasafeuae.com/products-plumbing-system.html#hdpe-plumbing
 - [Water Pumps – Grundfos](https://www.aquasafeuae.com/products-water-pumps.html): Energy-efficient submersible, booster and circulation pumps for residential, commercial and industrial use.
-- [Drainage System – Hepworth](https://www.aquasafeuae.com/products-drainage-system.html): BSI Kitemark certified uPVC above-ground drainage and ABS waste pipes conforming to BS EN 1329 and BS 4514.
+- [Drainage System – Hepworth HDPE and uPVC](https://www.aquasafeuae.com/products-drainage-system.html): PE80 and PE100 HDPE pipes for gravity sewers, surface water, foul drainage and sewage pumping mains (ISO 4427, butt fusion and electrofusion), plus BSI Kitemark uPVC and ABS drainage to BS EN 1329 and BS 4514. HDPE section: https://www.aquasafeuae.com/products-drainage-system.html#hdpe-drainage
 - [Water Heaters – Rheem](https://www.aquasafeuae.com/products-water-heater.html): Rheem Fury 82V electric storage water heaters (30–120 gallon) for UAE residential and commercial applications.
 - [Valves & Fittings – Vybik](https://www.aquasafeuae.com/products-valves.html): Brass ball valves, manifold splitters and plumbing fittings for PPR piping systems.
 - [Manhole Covers](https://www.aquasafeuae.com/products-manhole-covers.html): Cast iron and ductile iron manhole covers for infrastructure projects.
@@ -31,12 +31,13 @@
 
 - [Polymelt](https://www.aquasafeuae.com/brand-polymelt.html): ISO 9001 certified PP-R and PP-RCT pipe manufacturer.
 - [Grundfos](https://www.aquasafeuae.com/brand-grundfos.html): Global leader in energy-efficient pump solutions.
-- [Hepworth](https://www.aquasafeuae.com/brand-hepworth.html): BSI Kitemark certified uPVC and ABS pipe systems.
+- [Hepworth](https://www.aquasafeuae.com/brand-hepworth.html): BSI Kitemark uPVC and ABS pipe systems, plus PE80/PE100 HDPE pipes and fittings for pressurised water, gas, drainage and industrial use. Brochure: https://www.aquasafeuae.com/assets/Brochures/Hepworth/HDPE-Pipes-and-Fittings.pdf
 - [Rheem](https://www.aquasafeuae.com/brand-rheem.html): Rheem Fury 82V electric storage water heaters with Rheemglas lining and R-Foam insulation.
 - [Vybik](https://www.aquasafeuae.com/brand-vybik.html): High-quality brass ball valves and plumbing fittings.
 
 ## Blog Articles
 
+- [HDPE Pipes Explained: PE80 vs PE100, SDR Ratings and UAE Uses](https://www.aquasafeuae.com/blog-hdpe-pipes-pe80-vs-pe100-uae.html): What HDPE pipe is, how PE80 differs from PE100, SDR pressure ratings at 20°C, when to use HDPE for drainage versus plumbing, and how it compares with PPR and uPVC.
 - [PPR Pipe Classes: PN10, PN16 and PN20 Explained](https://www.aquasafeuae.com/blog-ppr-pipe-classes-pn10-pn16-pn20.html)
 - [Pressure Loss in PPR Piping Systems](https://www.aquasafeuae.com/blog-pressure-loss-ppr-piping-systems.html)
 - [How to Select a Pipe Using a Pressure Chart](https://www.aquasafeuae.com/blog-select-pipe-pressure-chart.html)
